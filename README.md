@@ -1,10 +1,13 @@
-# Hi 👋, I'm Frieren
+# Hi, I'm McQueen979
 Independent developer turning everyday efficiency and imagination into working software.
 
 <a href="https://github.com/McQueen979" target="_blank"><img  align=center src="https://img.shields.io/badge/Github-McQueen979-%230061ff?style=flat"/></a> 
 <a href="https://space.bilibili.com/308641611?spm_id_from=333.1365.0.0" target="_blank"><img  align=center src="https://img.shields.io/badge/Bilibili-我说上帝看我-%23ff41b7?style=flat"/></a>
+<a href="https://mcqueen979.github.io/" target="_blank"><img  align=center src="https://img.shields.io/badge/Hexo-Frieren-%23ffee57?style=flat"/></a>
+
+
 ### My projects
-| 图标 | 项目名称 | 项目介绍 |
+| Icon | Name | Description |
 |:---:|---|---|
 | <img src="./assets/RhythmLife.svg" width="54" height="54" alt="RhythmLife"> | [**RhythmLife · 时序成歌**](https://github.com/McQueen979/RhythmLife)<br><span style="font-size:16px;">日月忽其不淹兮，春与秋其代序</span> | 按日程安排提醒喝水、活动与休息的 Windows 桌面时间轴提醒工具。 |
 | <img src="./assets/WovenDay.svg" width="56" height="56" alt="WovenDay"> | [**WovenDay · 织就光阴**](https://github.com/McQueen979/wovenday)<br><span style="font-size:16px;">被细细织就的一日光阴</span> | 应用程序及窗口使用情况追踪记录工具。 |
