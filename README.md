@@ -3,7 +3,7 @@
 <a href="https://github.com/McQueen979" target="_blank"><img  align=center src="https://img.shields.io/badge/Github-McQueen979-%230061ff?style=flat"/></a> 
 <a href="https://space.bilibili.com/308641611?spm_id_from=333.1365.0.0" target="_blank"><img  align=center src="https://img.shields.io/badge/Bilibili-我说上帝看我-%23ff41b7?style=flat"/></a>
 ---
-## 我的项目
+### 我的项目
 | 图标 | 项目名称 | 一句话介绍 |
 |:---:|---|---|
 | <img src="./assets/RhythmLife.svg" width="56" height="56" alt="RhythmLife"> | [**RhythmLife · 时序成歌**](https://github.com/McQueen979/RhythmLife)<br><span style="font-size:16px;">日月忽其不淹兮，春与秋其代序</span> | 按日程安排提醒喝水、活动与休息的 Windows 桌面时间轴提醒工具。 |
@@ -11,7 +11,6 @@
 | <img src="./assets/reverie.svg" width="56" height="56" alt="Reverie"> | [**Reverie · 一枕星河**](https://github.com/McQueen979/reverie)<br><span style="font-size:16px;">醉后不知天在水，满船清梦压星河</span> | Windows 桌面梦境记录与回顾工具。 |
 | <img src="./assets/Chameleon.svg" width="56" height="56" alt="Chameleon"> | [**Chameleon · 变色龙**](https://github.com/McQueen979/chameleon)<br><span style="font-size:16px;">龙蛇之蛰，俾也可忘；玟璇隐曜，美玉韬光</span> | 上班摸鱼看文档的 Markdown 阅读器。 |
 | <img src="./assets/murmur.svg" width="56" height="56" alt="murmur"> | [**murmur · 连绵轻响**](https://github.com/McQueen979/murmur)<br><span style="font-size:16px;">幽响徐来，久久萦回</span> | 极简隐形音乐播放器，摸鱼听歌，不留痕迹。 |
-
 
 <!--
 
